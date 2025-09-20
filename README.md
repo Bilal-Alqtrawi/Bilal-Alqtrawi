@@ -28,9 +28,9 @@ I focus on creating clean UI/UX using **React, Redux, Tailwind CSS**, and other 
 ---
 
 ## 🔥 Featured Projects
-- 📌 **[Portfolio Website](https://github.com/Bilal-Alqtrawi/portfolio)** — A personal portfolio built with React and TailwindCSS.  
-- 📌 **[Task Manager App](https://github.com/Bilal-Alqtrawi/task-manager)** — A task management web app with localStorage support.  
-- 📌 **[RSA & Diffie-Hellman Algorithms](https://github.com/Bilal-Alqtrawi/crypto-algorithms)** — Implementation of encryption algorithms in JavaScript.  
+- 📌 **[Portfolio Website](https://bilal-alqtrawi.github.io/BA-Portfolio/)** — A personal portfolio built with React and TailwindCSS.  
+- 📌 **[Tawasol App](https://bilal-alqtrawi.github.io/tawasol-client/)** — A task management web app with localStorage support.  
+- 📌 **[E-store e-commerce](https://e-store-bilal.netlify.app/)** — Implementation of encryption algorithms in JavaScript.  
 
 ---
 
