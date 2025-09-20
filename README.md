@@ -1,8 +1,44 @@
-- 👋 Hi, I’m @Bilal-Alqtrawi
-- 👀 I’m passionate about front-end development, creating interactive and responsive web experiences.
-- 🌱 I’m currently focusing on enhancing my skills in (Front-End) development using JavaScript, React, and CSS frameworks.
-- 📫 Connect with me via Linkedin and Instagram: @bilal.7lqtrawi (Insta) + @bilal-alqtrawi (Linkedin).
-<!---
-Bilal-Alqtrawi/Bilal-Alqtrawi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+# Hi there, I'm Bilal 👋
+
+💻 **Front-End Developer | React Specialist | Software Engineer**
+
+---
+
+## 🚀 About Me
+I'm a passionate **Software Engineer** and **Front-End Developer** with over **4 years of experience** building modern, responsive, and interactive web applications.  
+I focus on creating clean UI/UX using **React, Redux, Tailwind CSS**, and other modern libraries.  
+
+🎯 My goal is to deliver high-quality, scalable, and user-friendly applications.
+
+---
+
+## 🛠️ Tech Stack
+- **Languages:** JavaScript (ES6+), HTML5, CSS3, Java, Dart, Python, C, C++ 
+- **Frameworks & Libraries:** React, Redux, Bootstrap, Tailwind CSS,React TanStack, Context API, MUI, more and more
+- **Tools & Platforms:** Git, GitHub, VS Code, Postman, Figma, PSD
+- **Other Skills:** OOP, TDD, Agile Methodology, REST APIs  
+
+---
+
+## 📊 GitHub Stats
+![Bilal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bilal-Alqtrawi&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bilal-Alqtrawi&layout=compact&theme=radical)
+
+---
+
+## 🔥 Featured Projects
+- 📌 **[Portfolio Website](https://github.com/Bilal-Alqtrawi/portfolio)** — A personal portfolio built with React and TailwindCSS.  
+- 📌 **[Task Manager App](https://github.com/Bilal-Alqtrawi/task-manager)** — A task management web app with localStorage support.  
+- 📌 **[RSA & Diffie-Hellman Algorithms](https://github.com/Bilal-Alqtrawi/crypto-algorithms)** — Implementation of encryption algorithms in JavaScript.  
+
+---
+
+## 📫 How to Reach Me
+- 💼 [LinkedIn](https://www.linkedin.com/in/bilal-alqtrawi-00ba8b18a/)  
+- 🌐 [Portfolio Website](https://Bilal-Alqtrawi)  
+- 📧 bilalQat@hotmail.com
+
+---
+
+⭐️ From [Bilal](https://github.com/Bilal-Alqtrawi)
