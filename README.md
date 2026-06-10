@@ -1,44 +1,94 @@
-# Hi there, I'm Bilal 👋
+# Hi, I'm Bilal Alqtrawi 👋
 
-💻 **Front-End Developer | React Specialist | Software Engineer**
+### Front-End Developer | React.js & Next.js Developer | Software Engineer
+
+Passionate Front-End Developer focused on building modern, responsive, and scalable web applications with React.js and Next.js.
+
+I enjoy transforming ideas and designs into high-performance user experiences while maintaining clean architecture, reusable components, and industry best practices.
 
 ---
 
 ## 🚀 About Me
-I'm a passionate **Software Engineer** and **Front-End Developer** with over **4 years of experience** building modern, responsive, and interactive web applications.  
-I focus on creating clean UI/UX using **React, Redux, Tailwind CSS**, and other modern libraries.  
 
-🎯 My goal is to deliver high-quality, scalable, and user-friendly applications.
+* 💻 Front-End Developer specializing in React.js and Next.js
+* 🎯 Focused on building responsive, accessible, and user-friendly interfaces
+* ⚡ Experienced with modern state management and data fetching solutions
+* 🌱 Continuously learning and improving my engineering skills
+* 🤝 Open to freelance opportunities and collaborative projects
 
 ---
 
 ## 🛠️ Tech Stack
-- **Languages:** JavaScript (ES6+), HTML5, CSS3, Java, Dart, Python, C, C++ 
-- **Frameworks & Libraries:** React, Redux, Bootstrap, Tailwind CSS,React TanStack, Context API, MUI, more and more
-- **Tools & Platforms:** Git, GitHub, VS Code, Postman, Figma, PSD
-- **Other Skills:** OOP, TDD, Agile Methodology, REST APIs  
+
+### Front-End
+
+* React.js
+* Next.js
+* TypeScript
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+* Tailwind CSS
+* Material UI
+* Bootstrap
+
+### State Management & Data Fetching
+
+* Redux Toolkit
+* Context API
+* TanStack Query
+* REST APIs
+
+### Tools
+
+* Git & GitHub
+* VS Code
+* Postman
+* Figma
+
+### Software Engineering
+
+* Object-Oriented Programming (OOP)
+* Data Structures & Algorithms
+* Agile Development
+* Software Design Principles
 
 ---
 
-## 📊 GitHub Stats
-![Bilal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bilal-Alqtrawi&show_icons=true&theme=radical)
+## 📌 Featured Projects
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bilal-Alqtrawi&layout=compact&theme=radical)
+### 🌐 Personal Portfolio
+
+Modern portfolio website showcasing projects, skills, and professional experience.
+
+### 🚚 WSL Driver Platform
+
+Landing page and dashboard system designed for drivers with a modern and responsive user experience.
+
+### 🏢 Al Ghaith & Al Khareef Website
+
+Corporate website developed to present company services and information professionally.
+
+### 📊 Dashboard Applications
+
+Multiple dashboard projects featuring analytics, data visualization, authentication, and API integrations.
 
 ---
 
-## 🔥 Featured Projects
-- 📌 **[Portfolio Website](https://bilal-alqtrawi.github.io/BA-Portfolio/)** — A personal portfolio built with React and TailwindCSS.  
-- 📌 **[Tawasol App](https://bilal-alqtrawi.github.io/tawasol-client/)** — A task management web app with localStorage support.  
-- 📌 **[E-store e-commerce](https://e-store-bilal.netlify.app/)** — Implementation of encryption algorithms in JavaScript.  
+## 📈 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bilal-Alqtrawi\&show_icons=true\&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bilal-Alqtrawi\&layout=compact\&theme=tokyonight)
 
 ---
 
-## 📫 How to Reach Me
-- 💼 [LinkedIn](https://www.linkedin.com/in/bilal-alqtrawi-00ba8b18a/)  
-- 🌐 [Portfolio Website](https://Bilal-Alqtrawi)  
-- 📧 bilalQat@hotmail.com
+## 📫 Connect With Me
+
+* LinkedIn: https://www.linkedin.com/in/bilal-alqtrawi-00ba8b18a/
+* Portfolio: https://bilal-alqtrawi.github.io/BA-Portfolio/
+* Email: [bbill4552@gmail.com](mailto:bbill4552@gmail.com)
 
 ---
 
-⭐️ From [Bilal](https://github.com/Bilal-Alqtrawi)
+⭐ Building modern web experiences with React.js & Next.js
