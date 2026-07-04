@@ -1,4 +1,4 @@
-# Hi, I'm Bilal Alqtrawi 👋
+# Hi, I'm Bilal Alqatrawi 👋
 
 ### Front-End Developer | React.js & Next.js Developer | Software Engineer
 
