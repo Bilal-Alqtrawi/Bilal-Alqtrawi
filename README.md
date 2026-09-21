@@ -1,94 +1,109 @@
-# Hi, I'm Bilal Alqatrawi 👋
+# Bilal Alqatrawi
 
-### Front-End Developer | React.js & Next.js Developer | Software Engineer
+### Front-End Engineer · React.js · Next.js · TypeScript
 
-Passionate Front-End Developer focused on building modern, responsive, and scalable web applications with React.js and Next.js.
+I build production-ready web applications with a focus on **performance, scalable UI architecture, accessibility, and clean user experiences**.
 
-I enjoy transforming ideas and designs into high-performance user experiences while maintaining clean architecture, reusable components, and industry best practices.
-
----
-
-## 🚀 About Me
-
-* 💻 Front-End Developer specializing in React.js and Next.js
-* 🎯 Focused on building responsive, accessible, and user-friendly interfaces
-* ⚡ Experienced with modern state management and data fetching solutions
-* 🌱 Continuously learning and improving my engineering skills
-* 🤝 Open to freelance opportunities and collaborative projects
+My work spans SaaS platforms, corporate websites, healthcare dashboards, e-commerce applications, and API-driven interfaces. I enjoy turning complex requirements into maintainable front-end systems and continuously improving the quality and performance of the products I work on.
 
 ---
 
-## 🛠️ Tech Stack
+## About
 
-### Front-End
-
-* React.js
-* Next.js
-* TypeScript
-* JavaScript (ES6+)
-* HTML5
-* CSS3
-* Tailwind CSS
-* Material UI
-* Bootstrap
-
-### State Management & Data Fetching
-
-* Redux Toolkit
-* Context API
-* TanStack Query
-* REST APIs
-
-### Tools
-
-* Git & GitHub
-* VS Code
-* Postman
-* Figma
-
-### Software Engineering
-
-* Object-Oriented Programming (OOP)
-* Data Structures & Algorithms
-* Agile Development
-* Software Design Principles
+- 💻 Front-End Engineer specializing in **React.js and Next.js**
+- 🧩 Experienced with **RBAC dashboards, SaaS interfaces, REST API integrations, and responsive web applications**
+- ⚡ Focused on **Core Web Vitals, performance optimization, SEO, accessibility, and reusable components**
+- 🛠️ Comfortable working with modern state management, data fetching, and UI systems
+- 🤝 Open to **remote roles, freelance projects, and collaborative engineering teams**
 
 ---
 
-## 📌 Featured Projects
+## Tech Stack
 
-### 🌐 Personal Portfolio
+**Languages**
 
-Modern portfolio website showcasing projects, skills, and professional experience.
+`JavaScript` `TypeScript` `HTML5` `CSS3` `SQL` `Sass`
 
-### 🚚 WSL Driver Platform
+**Frontend**
 
-Landing page and dashboard system designed for drivers with a modern and responsive user experience.
+`React` `Next.js` `Redux Toolkit` `TanStack Query` `Context API` `Tailwind CSS` `MUI` `SCSS` `Shadcn/UI` `Framer Motion` `Swiper.js`
 
-### 🏢 Al Ghaith & Al Khareef Website
+**Backend & Data**
 
-Corporate website developed to present company services and information professionally.
+`REST APIs` `Supabase` `Firebase` `MongoDB` `MySQL`
 
-### 📊 Dashboard Applications
+**Tools & Workflow**
 
-Multiple dashboard projects featuring analytics, data visualization, authentication, and API integrations.
-
----
-
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bilal-Alqtrawi\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bilal-Alqtrawi\&layout=compact\&theme=tokyonight)
+`Git` `GitHub Actions` `Postman` `Apidog` `Vercel` `Netlify` `Lighthouse` `Redux DevTools` `TanStack DevTools`
 
 ---
 
-## 📫 Connect With Me
+## Selected Work
 
-* LinkedIn: https://www.linkedin.com/in/bilal-alqtrawi-00ba8b18a/
-* Portfolio: https://bilal-alqtrawi.github.io/BA-Portfolio/
-* Email: [bbill4552@gmail.com](mailto:bbill4552@gmail.com)
+### GKL — Corporate Website
+Corporate website for a law firm, built with **Next.js 16, React 19, Tailwind CSS, and SSR-focused SEO architecture**.
+
+- Multi-page corporate experience
+- Structured inquiry and appointment flows
+- Metadata and Core Web Vitals optimization
+
+### ARSL — Healthcare Management System
+Enterprise healthcare dashboard covering clinical workflows, administration, pharmacy tracking, communication, and booking.
+
+- Role-based access control across 8+ core modules
+- Real-time chat and video consultation features
+- Booking calendars and secure session/financial flows
+
+### Qira — SaaS Platform
+Responsive SaaS landing page for a restaurant management platform.
+
+- Next.js 15 + React 19 + Tailwind CSS
+- Core Web Vitals and SEO optimization
+- Custom Open Graph assets and production domain setup
+
+### Moawen — SaaS Platform
+Ongoing front-end engineering and technical support for a production SaaS platform.
+
+- 10+ RBAC/KYC dashboard modules
+- 20+ REST API integrations
+- React Query-based transactional data flows
 
 ---
 
-⭐ Building modern web experiences with React.js & Next.js
+## Experience
+
+**Front-End & Tech Support Engineer — Moawen Platform**  
+Remote · Dec 2025 — Present
+
+**Front-End Developer — Freelancer**  
+Gaza, Palestine · 2025 — Present
+
+Selected work includes production SaaS applications, dashboards, e-commerce interfaces, and responsive web experiences.
+
+---
+
+## Education
+
+**Al-Azhar Gaza University**  
+Bachelor of Software Engineering · 2025
+
+Relevant areas include Web Development, OOP, Data Structures & Algorithms, Database Systems, Software Testing, Cloud Computing, and Requirements Engineering.
+
+---
+
+## GitHub
+
+[![GitHub followers](https://img.shields.io/github/followers/Bilal-Alqtrawi?style=flat&label=Followers)](https://github.com/Bilal-Alqtrawi)
+[![GitHub stars](https://img.shields.io/github/stars/Bilal-Alqtrawi?style=flat&label=Stars)](https://github.com/Bilal-Alqtrawi)
+
+---
+
+## Connect
+
+- 🌐 **Portfolio:** https://bilal-alqtrawi.github.io/BA-Portfolio/
+- 💼 **LinkedIn:** https://linkedin.com/in/bilalalqatrawi
+- 📧 **Email:** bbill4552@gmail.com
+
+---
+
+> Building reliable, fast, and maintainable web experiences with React.js & Next.js.
