@@ -31,10 +31,10 @@ Right now I'm with the **Fikratak** team working on **Arsl**, a telehealth and h
       <p><sub>Next.js · React Query · Redux Toolkit · MUI</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://nexvio.ae"><img src="assets/nexvio.webp" alt="NexVio website"></a>
-      <h3>NexVio</h3>
-      <p>UAE company for point-of-sale and smart commerce devices. Interactive components, 3D map views, light and dark themes.</p>
-      <p><sub>React · TypeScript · Tailwind CSS · Framer Motion</sub></p>
+      <a href="https://www.qira.ltd"><img src="assets/qira.webp" alt="Qira website"></a>
+      <h3>Qira</h3>
+      <p>Landing page for a restaurant management platform, with its Open Graph and media assets.</p>
+      <p><sub>Next.js · TypeScript · Tailwind CSS · Framer Motion</sub></p>
     </td>
   </tr>
   <tr>
@@ -53,10 +53,10 @@ Right now I'm with the **Fikratak** team working on **Arsl**, a telehealth and h
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.qira.ltd"><img src="assets/qira.webp" alt="Qira website"></a>
-      <h3>Qira</h3>
-      <p>Landing page for a restaurant management platform, with its Open Graph and media assets.</p>
-      <p><sub>Next.js · TypeScript · Tailwind CSS · Framer Motion</sub></p>
+      <a href="https://nexvio.ae"><img src="assets/nexvio.webp" alt="NexVio website"></a>
+      <h3>NexVio</h3>
+      <p>UAE company for point-of-sale and smart commerce devices. Interactive components, 3D map views, light and dark themes.</p>
+      <p><sub>React · TypeScript · Tailwind CSS · Framer Motion</sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://www.masatoys.com/home"><img src="assets/masa.webp" alt="Masa Toys store"></a>
